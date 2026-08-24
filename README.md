@@ -1,16 +1,138 @@
-# React + Vite
+# Samsung Galaxy Ultra
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Samsung Galaxy Ultra product experience built with React, Vite, Three.js, and GSAP.
 
-Currently, two official plugins are available:
+This project focuses on creating an interactive product website with 3D visualization, animated sections, product highlights, features, and processor information.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![Samsung Galaxy Ultra](./public/assets/Samsung_Read_Img.png)
 
-## React Compiler
+## Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+https://samsung-galaxy-ultra.vercel.app/
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Responsive product landing page
+* Interactive 3D Samsung Galaxy Ultra model
+* 3D rendering with Three.js
+* Product highlights section
+* Product features section
+* Processor section
+* Animated UI elements
+* GSAP animations
+* Motion animations
+* Responsive navigation
+* Modern product-focused interface
+
+## Technologies
+
+* React 19
+* Vite
+* JavaScript
+* CSS
+* Three.js
+* React Three Fiber
+* React Three Drei
+* GSAP
+* Motion
+* Bootstrap
+* Bootstrap Icons
+
+## 3D Experience
+
+The project includes an interactive 3D phone model powered by Three.js and React Three Fiber.
+
+The model is loaded from a GLB file and displayed inside the product experience to create an interactive product presentation.
+
+## Project Structure
+
+```text
+src/
+├── components/
+│   └── ParticleText.jsx
+│
+├── Pages/
+│   ├── Features.jsx
+│   ├── Footer.jsx
+│   ├── Hero.jsx
+│   ├── HighLights.jsx
+│   ├── Model.jsx
+│   ├── Navbar.jsx
+│   ├── Processor.jsx
+│   ├── Product3D.jsx
+│   └── screen.jsx
+│
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx
+
+public/
+├── assets/
+└── models/
+    └── SAMSUNG Galaxy S26 Ultra.glb
+```
+
+## Getting Started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/Saif-Alaa/Samsung-Galaxy-Ultra.git
+```
+
+### Navigate to the project
+
+```bash
+cd Samsung-Galaxy-Ultra
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Start the development server
+
+```bash
+npm run dev
+```
+
+The application will then be available on the local development server provided by Vite.
+
+## Build
+
+To create a production build
+
+```bash
+npm run build
+```
+
+To preview the production build
+
+```bash
+npm run preview
+```
+
+## Project Goals
+
+The main goal of this project was to build a modern product experience while practicing
+
+* React component architecture
+* 3D web development
+* Three.js integration
+* Animation systems
+* Responsive UI development
+* Product-focused web design
+
+## Repository
+
+https://github.com/Saif-Alaa/Samsung-Galaxy-Ultra
+
+## Author
+
+Saif Alaa
+
+GitHub
+https://github.com/Saif-Alaa
